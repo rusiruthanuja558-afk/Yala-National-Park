@@ -1,0 +1,6 @@
+{
+  "name": "Yala National Park",
+  "description": "Discover the wild heart of Sri Lanka. A comprehensive editorial wildlife, safari, conservation, and travel guide to Yala National Park in English, Sinhala, and Tamil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
